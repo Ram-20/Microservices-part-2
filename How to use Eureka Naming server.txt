@@ -1,0 +1,31 @@
+Eureka naming server provides service registration and service discovery
+
+Steps
+1.Create component for Eureka Naming server
+2.Use the following annotation in application class
+@EnableEurekaServer
+
+2.In the application.properties file enter the
+following
+server.port=8761 
+ 
+eureka.client.register-with-eureka=false 
+eureka.client.fetch-registry=false 
+ 
+logging.level.com.netflix.eureka=OFF 
+logging.level.com.netflix.discovery=OFF 
+eureka.client.jersey.enabled=false
+
+3.In the microservice, enter the following dependency in pom.xml file
+<dependency>
+<groupid>org.springframework.cloud</groupid>
+<artifactid>spring-cloud-starter-eureka
+<dependency>
+
+4.In the application class of microservice, enter the following annotation
+@EnableDiscoveryClient
+
+5.In the application.properties enter the following
+eureka.client.service-url.default-zone=http:localhost:8761/eureka
+
+

@@ -1,0 +1,8 @@
+1.Microservices introduction with examples
+2.Eureka Discovery service
+3.Intercommunication between microservices using Feign
+4.Spring Cloud gateway
+5.Implementing fault tolerance with Spring Cloud Hystrix
+6.Spring cloud Circuit Breaker and fallback mechanisms
+7.Configuring microservices using Spring Cloud Config
+8.Role-based access control (RBAC) in microservices,

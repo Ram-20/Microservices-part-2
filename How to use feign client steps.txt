@@ -1,0 +1,16 @@
+Feign client
+
+steps
+1.Following Entry in the pom.xml for the dependency
+<dependency>
+<groupId>org.springframework.cloud</groupId>
+<artifactId>spring-cloud-starter-openfeign</artifactId>
+</dependency>
+
+2.@EnableFeignClients before the application class
+
+3.Write the interface with the annotation @FeignClient and give the values for attributes microservice name and url
+
+4. Define the methods inside the interface  which are replica of methods in the other microservice that we want to invoke.
+
+5.Now call the methods from the controller class where you want to invoke the other microservice
